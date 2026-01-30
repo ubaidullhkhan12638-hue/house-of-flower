@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    .navbar-nav {
+      margin-left: 700px;
+      color: white;
+      font-size: medium;
+      font-weight: bold;
+    }
+     .nav-link{
+         color: rgb(8, 6, 6);
+     }
+     .nav-link:hover{
+      background-color:rgb(20, 19, 19);
+      color: white;
+       border-radius: 999px; 
+  transition: all 0.3s ease;
+     }
+    .dropdown-menu{
+      background-color: lightgrey;
+    }
+    .dropdown-menu:hover{
+      color: white;
+      
+    }
+    body {
+        margin: 0;
+        font-family: "Arial", sans-serif;
+    }
+
+    .hero {
+        width: 100%;
+        height: 100vh; /* full screen */
+        background-image: url(/in2.png); /* <-- yahan apni image ka path */
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 80px;
+        box-sizing: border-box ;
+    }
+
+    .content {
+        text-align: left;
+        color: #000000;
+        background: (255, 255, 255, 0.6); /* optional light overlay */
+        padding: 30px 40px; 
+        font-weight: bolder;
+
+    }
+
+    .content small {
+        letter-spacing: 2px;
+        font-size: 14px;
+    }
+
+    .content h1 {
+        font-size: 48px;
+        margin: 10px 0 20px; 
+        
+    }
+
+    .btn {
+        text-decoration: none;
+        color:white;
+        font-size: 14px;
+        letter-spacing: 2px;
+        border-bottom: 1px solid #000;
+        padding-bottom: 5px;
+        background-color: black;
+    }
+    .nav-item{
+      color: white;
+    }
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flower-footer {
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.footer-box h2 {
+    color: #1a1818;
+    margin-bottom: 12px;
+}
+
+.footer-box h3 {
+    color: #0a090a;
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 8px;
+}
+
+.footer-box ul li a,
+.social-links a {
+    text-decoration: none;
+    color: #6a1b9a;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover,
+.social-links a:hover {
+    color: #d81b60;
+}
+
+.social-links a {
+    display: inline-block;
+    margin-right: 10px;
+    margin-top: 8px;
+}
+
+.footer-bottom {
+    background-color: #f1eff0;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    color: #333;
+}
+.about-section {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.about-section h1 {
+    text-align: center;
+    color: #050505;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.about-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.about-section span {
+    color: #000000;
+    font-weight: bold;
+}
+
+.about-section .ending {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+    color: #333;
+    font-weight: bold;
+}
+   
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid CF">
+    <a class="navbar-brand" href="#">𝓗𝓸𝓾𝓼𝓮 𝓸𝓯 𝓕𝓵𝓸𝔀𝓮𝓻 </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <!-- <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="CONTACT.HTML">CONTACT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="BOQUTES.HTML">BOUQUETS</a>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link" href="CONTACT.HTML">CONTACT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="BOQUTES.HTML">BOUQUETS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="jwellery.html">JWELLERY</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            OCCASIONS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="birthday.html/birthday.html">Happy birthday</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="eid.html">Eid collection</a></li>
+             <li><a class="dropdown-item" href="fatherday.html">Father day</a></li>
+              <li><a class="dropdown-item" href="happyanvi.html">Happy anniversary</a></li>
+               <li><a class="dropdown-item" href="ramdan.html">Ramdan mubarak</a></li>
+          </ul>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="hero">
+  
+    <div class="content">
+        <small>LIFE IS BETTER</small>
+        <h1>with FLOWERS</h1>      
+    </div>
+</div> 
+<section class="about-section">
+    <h1>About Us</h1>
+
+    <p>
+        Welcome to <span>House of Flower</span> — jahan phool sirf phool nahi rehte, 
+        balkay feelings, emotions aur yaadein ban jaate hain.  
+        Humari website un logon ke liye hai jo apni khushi, pyaar aur special moments
+        ko kuch khaas banana chahte hain.
+    </p>
+
+    <p>
+        House of Flower aik aisi jagah hai jahan aapko har rang, har khushboo aur har 
+        design ka flower milta hai. Hum sirf flowers sell nahi karte, hum bouquets 
+        ko art ki tarah design karte hain — chahe wo birthdays ho, weddings ho, 
+        anniversaries ho ya koi surprise moment.
+    </p>
+
+    <p>
+        Hum professional <strong>flower decoration services</strong> bhi provide karte hain. 
+        Shaadi ho, engagement ho, mehndi ho ya koi private event — hum har jagah 
+        ko flowers se itna khoobsurat bana dete hain ke dekhne wala bas dekhte hi reh jata hai.
+        Har decoration fresh flowers, modern themes aur elegant designs ke saath ki jati hai.
+    </p>
+
+    <p>
+        Sirf flowers hi nahi, <strong>House of Flower</strong> par hum 
+        beautiful handmade <strong>bouquets</strong> aur stylish 
+        <strong>jewellery designs</strong> bhi banate hain.  
+        Humari jewellery classy, unique aur specially un logon ke liye hoti hai 
+        jo kuch different pehnna pasand karte hain.
+    </p>
+
+    <p>
+        Phool pyaar ki zubaan hote hain — aur hum isi zubaan ko samajhte hain.  
+        Har bouquet, har decoration aur har jewellery piece hum dil se banate hain, 
+        taake jab aap kisi ko gift dein to wo sirf cheez na ho, balkay aik ehsaas ho.
+    </p>
+
+    <p class="ending">
+        Agar aap quality, beauty aur trust ek hi jagah chahte hain,  
+        to <span>House of Flower</span> aap ke liye perfect choice hai 🌸
+    </p>
+
+</section>
+
+ <footer class="flower-footer">
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h2>HOUSE OF FLOWER</h2>
+                <p>
+                    We deliver fresh, beautiful flowers to spread
+                    love, joy, and happiness in every moment.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>Email: info@flowerbliss.com</p>
+                <p>Phone: +92 300 1234567</p>
+
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> HOUSE OF FLOWER| All Rights Reserved</p>
+        </div>
+    </footer>
+    <!-- ===== FOOTER END ===== -->
+
+    <script src="footer.js">
+        // Auto update year
+document.getElementById("year").textContent = new Date().getFullYear();
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    .navbar-nav {
+      margin-left: 750px;
+      color: white;
+      font-size: medium;
+      font-weight: bold;
+    }
+     .nav-link{
+         color: black;
+     }
+     .nav-link:hover{
+      background-color:pink;
+      color: white;
+     }
+    .dropdown-menu{
+      background-color: lightgrey;
+    }
+    .dropdown-menu:hover{
+      color: white;
+      
+    }
+    body {
+        margin: 0;
+        font-family: "Arial", sans-serif;
+    }
+
+    .hero {
+        width: 100%;
+        height: 100vh; /* full screen */
+        background-image: url(/img7777777754.jpg);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 80px;
+        box-sizing: border-box ;
+    }
+
+    .content {
+        text-align: left;
+        color: #fdfcfc;
+        background: (255, 255, 255, 0.6); /* optional light overlay */
+        padding: 30px 40px; 
+        font-weight: bolder;
+
+    }
+
+    .content small {
+        letter-spacing: 2px;
+        font-size: 14px;
+    }
+
+    .content h1 {
+        font-size: 48px;
+        margin: 10px 0 20px;
+    }
+
+    .btn {
+        text-decoration: none;
+        color:white;
+        font-size: 14px;
+        letter-spacing: 2px;
+        border-bottom: 1px solid #000;
+        padding-bottom: 5px;
+        background-color: black;
+        
+    }
+    body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+
+        .story-container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        .story-container h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .story-container p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #333;
+        }
+        body {
+            margin: 0;
+            font-family: "Arial", sans-serif;
+            background-color: #f6efdf;
+        }
+
+        .hero-section {
+            display: flex;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .hero-image {
+            flex: 1;
+            background-color: #eee;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+        }
+
+        .hero-content {
+            flex: 1;
+            padding: 80px 70px;
+        }
+
+        .hero-content h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 35px;
+            max-width: 500px;
+        }
+
+        .hero-content button {
+            background-color: #111;
+            color: #fff;
+            border: none;
+            padding: 16px 50px;
+            font-size: 14px;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition:  0.3s ease;
+        }
+
+        .hero-content button:hover {
+            background-color: #333;
+        }
+
+        @media (max-width: 900px) {
+            .hero-section {
+                flex-direction: column;
+            }
+
+            .hero-image img {
+                height: auto;
+            }
+
+            .hero-content {
+                padding: 40px 25px;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin: 0 auto 30px;
+            }
+        }
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  padding: 40px;
+}
+
+.collections h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card span {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .collection-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f6f3ec;
+}
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-container {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    background-color: #f6f3ec;
+}
+
+/* Image Section */
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Content Section */
+.hero-content {
+    flex: 1;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.small-title {
+    letter-spacing: 3px;
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 420px;
+}
+
+.btn {
+    display: inline-block;
+    width: 160px;
+    padding: 14px 0;
+    text-align: center;
+    background-color: #111;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #333;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero-container {
+        flex-direction: column;
+        margin-top: 80px;
+    }
+
+    .hero-content {
+        padding: 50px 30px;
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin: 0 auto 30px;
+    }
+}
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Section */
+.content {
+  flex: 1;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand {
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.content h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  max-width: 420px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  width: 160px;
+  padding: 14px 0;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #333;
+}
+
+/* Right Section */
+.image {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.image img {
+  max-width: 80%;
+  height: auto;
+}
+
+.btn1{
+    margin-left: 750px;
+}
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid CF">
+    <a class="navbar-brand" href="#">𝓗𝓸𝓾𝓼𝓮 𝓸𝓯 𝓕𝓵𝓸𝔀𝓮𝓻 </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/CONTACT.HTML">CONTACT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/BOQUTES.HTML">BOUQUETS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/jwellery.html">JWELLERY</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            OCCASIONS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/birthday.html/">Happy birthday</a></li>
+            <li><a class="dropdown-item" href="/eid.html">Eid collection</a></li>
+             <li><a class="dropdown-item" href="/fatherday.html">Father day</a></li>
+              <li><a class="dropdown-item" href="/happyanvi.html">Happy anniversary</a></li>
+               <li><a class="dropdown-item" href="/ramdan.html">Ramdan mubarak</a></li>
+        
+          </ul>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="hero" data-aos="flip-left">
+    <div class="content">
+        <small></small>
+        <h1></h1>
+        <a href="/hero.html.html" class="btn btn1" data-aos="flip-left">EXPLORE NOW →</a>
+        
+    </div>
+   
+</div>
+
+    <div class="story-container"data-aos="flip-right">
+        <h1>Our Story</h1>
+
+        <p>
+            House of Flowers is Pakistan's top gifting service, dedicated to
+            transforming gifts into meaningful connections.
+        </p>
+
+        <p>
+            Our collection features exquisite flower arrangements, delectable
+            chocolates, and thoughtful gift boxes. We're committed to crafting
+            quality creations that resonate with emotions, making every gift a
+            symbol of heartfelt appreciation. With personalized services and
+            timely deliveries, we ensure a seamless experience.
+        </p>
+
+        <p>
+            Join us in the art of expression, where "House of Flowers" becomes
+            the embodiment of thoughtful gifting, spreading joy and forging
+            lasting bonds.
+        </p>
+    </div>
+    <section class="hero-section">
+        <div class="hero-image" data-aos="fade-down-left">
+            <!-- Replace image path -->
+            <img src="/eproject pic/img14.jpg
+            " alt="Flower Bouquet">
+        </div>
+
+        <div class="hero-content"data-aos="flip-up">
+            <h1>House of Flowers</h1>
+            <p>
+                Crafting Emotions through Exquisite Gifts. Elevate your gifting
+                experience with our meticulously curated flower bouquets,
+                luxurious gift boxes, and heartfelt creations. Unwrap the beauty
+                of emotions with every thoughtful gesture.
+            </p>
+
+            <button>BOUQUETS</button>
+        </div>
+    </section>
+    <section class="collections">
+    <h1>Collections</h1>
+
+    <div class="collection-grid" data-aos="flip-left">
+      <div class="card">
+        <img src="/eproject pic/img19.jpg" data-aos="flip-left" alt="Bouquets">
+        <span>Bouquets</span>
+      </div>
+
+      <div class="card" >
+        <img src="/eproject pic/img10.jpg" data-aos="flip-left" alt="Boxes">
+        <span>Boxes</span>
+      </div>
+
+      <div class="card" data-aos="fade-up"
+     data-aos-anchor-placement="center-center">
+      
+        <img src="/img9998.jpg" alt="Flower Jewellery">
+        <span>Flower Jewellery</span>
+      </div>
+    </div>
+  </section>
+  
+
+  
+</section>
+    <section class="collections">
+    <h1></h1>
+
+    <div class="collection-grid" data-aos="flip-left">
+      <div class="card">
+        <img src="/imagessssssssss.jpg" data-aos="flip-left" alt="Bouquets">
+        <span>petal paws</span>
+      </div>
+
+      <div class="card" >
+        <img src="/eproject pic/bouquets/img2.jpg" data-aos="flip-left" alt="Boxes">
+        <span>always & Forever</span>
+      </div>
+
+      <div class="card" data-aos="fade-up"
+     data-aos-anchor-placement="center-center">
+      
+        <img src="/eproject pic/bouquets/img3.jpg" alt="Flower Jewellery">
+        <span>loves notes</span>
+      </div>
+    </div>
+  </section>
+
+
+
+
+</section>
+    <section class="collections">
+    <h1></h1>
+
+    <div class="collection-grid" data-aos="flip-left">
+      <div class="card">
+        <img src="/eproject pic/img9.jpg" data-aos="flip-left" alt="Bouquets">
+        <span>fathers,pride</span>
+      </div>
+
+      <div class="card" >
+        <img src="/eproject pic/immmmmg.jpg" data-aos="flip-left" alt="Boxes">
+        <span>coral Reef</span>
+      </div>
+
+      <div class="card" data-aos="fade-up"
+     data-aos-anchor-placement="center-center">
+      
+        <img src="/eproject pic/imaaaaaages.jpg" alt="Flower Jewellery">
+        <span>blue passion</span>
+      </div>
+    </div>
+  </section>  
+
+
+
+
+
+  
+  <section class="product-section">
+    <h1>RED ROSE</h1>
+  <div class="product-grid">
+    <section class="">
+    <div class="hero-container" >
+   
+        <!-- Left Image -->
+        <div class="hero-image">
+            <img src="/img2221.jpg" data-aos="flip-up"  alt="Red Rose Bouquet" height="250" weight="300" >
+        </div>
+
+        <!-- Right Content -->
+        <div class="hero-content"data-aos="flip-up">
+            <span class="small-title">BOX OF LOVE</span>
+            <h1>The Red Rose</h1>
+            <p>
+                The red rose symbolizes love due to its deep, vibrant color,
+                which has been culturally associated with passion and affection
+                for centuries, making it an iconic representation of romantic emotions.
+            </p>
+            <a href="#" class="btn">EXPLORE</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+  
+  <section class="container">
+    <!-- Left Content -->
+    <div class="content"data-aos="flip-up">
+      <span class="brand">GLOW</span>
+      <h1>White Roses</h1>
+      <p data-aos="flip-up">
+        White roses symbolize purity, innocence, and new beginnings,
+        making them a classic choice for weddings and other meaningful
+        occasions. They can also represent reverence, remembrance,
+        and honor.
+      </p>
+      <button class="btn">EXPLORE</button>
+    </div>
+
+    <!-- Right Image -->
+    <div class="image">
+      <img src="/img.jpg"data-aos="zoom-in-up" alt="White Roses Bouquet">
+    </div>
+  </section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+
+
+      
+   
+<section class="product-section">
+    <h1>pink rose</h1>
+  <div class="product-grid">
+    <section class="">
+    <div class="hero-container" >
+   
+        <!-- Left Image -->
+        <div class="hero-image"data-aos="flip-left">
+            <img src="/eproject pic/iiiiiiimage.jpg"data-aos="flip-left" data-aos="flip-up"  alt="Red Rose Bouquet" height="250" weight="300" >
+        </div>
+
+        <!-- Right Content -->
+        <div class="hero-content"data-aos="flip-up">
+            <span class="small-title">BOX OF LOVE</span>
+            <h1>pink rose</h1>
+            <p data-aos="flip-left">
+                Pink roses symbolize gratitude, admiration, and affection, making them a perfect choice to express appreciation and fondness for someone special. The different shades of pink can also convey various nuances of emotions, from sweetness to admiration. Lighter shades can convey gentleness and admiration, while deeper pinks may express gratitude and thankfulness.
+            </p>
+            <a href="#" class="btn">EXPLORE</a>
+        </div>
+
+    </div>
+</section>
+  
+
+
+
+<section class="container">
+    <!-- Left Content -->
+    <div class="content"data-aos="flip-up">
+      <span class="brand">GLOW</span>
+      <h1>with love</h1>
+      <p data-aos="flip-up">
+        Immerse your space in everlasting beauty with our meticulously crafted artificial flower arrangements, capturing the essence of nature's grace with none of the wilting
+      </p>
+      <button class="btn">EXPLORE</button>
+    </div>
+
+    <!-- Right Image -->
+    <div class="image">
+      <img src="/eproject pic/iiiimmmmmaaaggge.jpg"data-aos="zoom-in-up" alt="White Roses Bouquet">
+    </div>
+  </section>
+  
+
+
+
+
+
+</body>
+</html>
